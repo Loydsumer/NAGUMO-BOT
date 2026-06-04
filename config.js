@@ -6,14 +6,14 @@ const config = {
     botTag:     "@CHEON",
     botVersion: "2.0.0",
     botDev:     "𝐋𝐎𝐘𝐃",
-    devNumber:  "4917672339436",
+    devNumber:  "25772090595",
 
     sessions:   "sessions",
-    botNumber:  "", // رقم البوت هنا ضروري 
+    botNumber:  "25772090595", // رقم البوت هنا ضروري 
 
 
     owner: [
-        "4917672339436", //رقم المطور
+        "25772090595", //رقم المطور
     ],
 
     ownerLid: [],
